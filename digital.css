@@ -1,0 +1,31 @@
+body{
+    background:linear-gradient(to right, #0a75df, #04b932, white);
+    background:linear-gradient(to left, #0cb57f, #9315d6, rgb(221, 17, 17));
+    display:flex;
+    justify-content:center;  
+    text-align:center;     
+}
+.container{
+    justify-content:center;                                                        
+    display:flex;
+    border:2px solid white;
+    border-radius:10px;
+    width: 400px;
+    height: 350px;
+    background-color:white;
+    box-shadow: 2px 4px 8px 10px aqua;
+    /* position:relative; */
+    position:relative;
+    top:100px;
+    bottom:100px;
+    align-items:center;
+
+}
+h1{
+    color:rgb(23, 21, 21);
+    font-size:90px;
+    font-family:'times new roman',times,serif;
+    text-align: center;
+    justify-content:center;
+    display:flex;
+}
